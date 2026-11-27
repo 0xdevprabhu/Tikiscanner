@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Outer Reticle Arcs (kept cleanly inside 66dp adaptive safe zone [21..87]) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34.5,35.5 A27,27 0 0,1 74.5,36"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="74.5"
+                android:endY="36"
+                android:startX="34.5"
+                android:startY="35.5"
+                android:type="linear">
+                <item android:color="#FF1E56FF" android:offset="0.0" />
+                <item android:color="#FF18D9EC" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M78,42.5 A27,27 0 0,1 79,63"
+        android:strokeWidth="1.9"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="79"
+                android:endY="63"
+                android:startX="78"
+                android:startY="42.5"
+                android:type="linear">
+                <item android:color="#FF18D9EC" android:offset="0.0" />
+                <item android:color="#FF3867F5" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M29,48 A27,27 0 0,0 41,77.5"
+        android:strokeColor="#FF2A62FF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.9" />
+
+    <!-- Reticle Crosshair Ticks (Top, Left, Right) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,23 L54,32.5"
+        android:strokeColor="#FF18C8D9"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.4" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M25.5,56.5 L33,56.5"
+        android:strokeColor="#FF18C8D9"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M76.5,56.5 L82.5,56.5"
+        android:strokeColor="#FF3867F5"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Stylized T Vertical Stem (electric blue -> purple curve) -->
+    <path android:pathData="M42,46.5 L57.5,46.5 C51.5,51.5 51,69.5 64,79.5 C52,81.5 41.5,76.5 41.5,64.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="58"
+                android:endY="81"
+                android:startX="45"
+                android:startY="46.5"
+                android:type="linear">
+                <item android:color="#FF0E3CE8" android:offset="0.0" />
+                <item android:color="#FF3867F5" android:offset="0.45" />
+                <item android:color="#FF8B47F6" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Stylized T Aerodynamic Top Bar (electric blue -> glowing cyan) -->
+    <path android:pathData="M23.5,47 C25.5,38.5 34.5,36.5 43.5,36.5 L72.5,36.5 C74.5,36.5 75.5,38 74.5,40 C72.5,44.5 66,47 58.5,47 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="74"
+                android:endY="42"
+                android:startX="24"
+                android:startY="42"
+                android:type="linear">
+                <item android:color="#FF1550FA" android:offset="0.0" />
+                <item android:color="#FF199CFF" android:offset="0.48" />
+                <item android:color="#FF1AF0F5" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Wi-Fi Wave Arc 1 (Outer) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M56.5,55.5 A19.5,19.5 0 0,1 78,69.5"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.2">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="78"
+                android:endY="69.5"
+                android:startX="56.5"
+                android:startY="55.5"
+                android:type="linear">
+                <item android:color="#FF1B57FF" android:offset="0.0" />
+                <item android:color="#FF18D9F2" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Wi-Fi Wave Arc 2 (Middle) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M58.5,62.5 A12.5,12.5 0 0,1 72,71.5"
+        android:strokeLineCap="round"
+        android:strokeWidth="4.0">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="72"
+                android:endY="71.5"
+                android:startX="58.5"
+                android:startY="62.5"
+                android:type="linear">
+                <item android:color="#FF3D66F5" android:offset="0.0" />
+                <item android:color="#FF1AD5EE" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Wi-Fi Wave Arc 3 (Inner) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M60.5,69.2 A6.5,6.5 0 0,1 66.5,73.8"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.6">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:endX="66.5"
+                android:endY="73.8"
+                android:startX="60.5"
+                android:startY="69.2"
+                android:type="linear">
+                <item android:color="#FF6D55F6" android:offset="0.0" />
+                <item android:color="#FF339DFF" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Wi-Fi Orb Dot -->
+    <path android:pathData="M61.5,77.2 m-3.3,0 a3.3,3.3 0,1 1,6.6 0 a3.3,3.3 0,1 1,-6.6 0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="64.5"
+                android:endY="80"
+                android:startX="58.5"
+                android:startY="74.5"
+                android:type="linear">
+                <item android:color="#FFC34DFF" android:offset="0.0" />
+                <item android:color="#FF7F3BF5" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+</vector>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="light_bg">#F6F8FF</color>
+    <color name="midnight_bg">#080B12</color>
+    <color name="midnight_surface">#101622</color>
+    <color name="primary_blue">#3867F5</color>
+    <color name="electric_cyan">#18C8D9</color>
+    <color name="soft_purple">#8B6CF6</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
